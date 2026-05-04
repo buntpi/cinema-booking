@@ -1,5 +1,5 @@
 # cinema-booking
-
+```txt
 1. System Architecture Diagram
                 ┌──────────────────────┐
                 │     Vue Frontend     │
@@ -117,3 +117,4 @@ Realtime
     Trade-offs
       Admin auth is simplified via header (X-Role)
       No backend token verification (for demo speed)
+```
